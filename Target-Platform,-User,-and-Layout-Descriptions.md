@@ -1,1 +1,3 @@
-Welcome to the group8_project2 wiki!
+Target Platform: A standard 16:9 computer display.
+
+Layout Description: 
